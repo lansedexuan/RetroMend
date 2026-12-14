@@ -1,0 +1,15 @@
+# T38 TG-MADDPG adapted (single-intersection; GAT over movements + CNN-LSTM prediction + PPO).
+# Not the original 9-intersection MADDPG code; documented adaptation.
+scenario: train_four_345
+model: gat
+total_timesteps: 1000000
+num_envs: 3
+seed: 1
+n_steps: 2048
+batch_size: 64
+vf_coef: 0.5
+predictor: checkpoints/methods/hybrid_cnn_lstm_ppo/hybrid_cnn_lstm_env2.pt
+predictor_type: cnn_lstm
+out_dir: artifacts/methods/tg_maddpg_adapted/tg_maddpg_adapted_env2_d0_1m
+run_root: artifacts/methods/tg_maddpg_adapted
+eval: 5 routes x seeds 1001-1003, refine=0, D0

@@ -1,0 +1,26 @@
+# RetroMend main environment (Python 3.10; conda env: retromend)
+# TSC-DelayLight + RetroMend, SUMO/tshub.
+# System requirement: Eclipse SUMO 1.10+
+#   export SUMO_HOME=/path/to/sumo
+# Install from the repository root:
+#   pip install -r requirements.txt
+#   pip install -e projects/TransSimHub --no-deps
+
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.3.3
+matplotlib==3.10.9
+SciencePlots==2.2.2
+torch==2.2.2
+stable-baselines3==2.3.2
+gymnasium==0.29.1
+eclipse-sumo==1.16.0
+libsumo==1.24.0.post0
+libtraci==1.24.0.post0
+sumolib==1.24.0.post0
+traci==1.24.0.post0
+loguru==0.8.0
+tqdm==4.70.1
+tensorboard==2.22.0
+PyYAML==6.0.3
+-e ./projects/TransSimHub

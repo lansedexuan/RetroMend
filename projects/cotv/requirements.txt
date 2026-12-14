@@ -1,0 +1,21 @@
+# Legacy CoTV environment (optional; Python 3.9; conda env: retromend-legacy)
+# Used for CoTV/Flow legacy code, multi-intersection experiments that were
+# archived, and the project's unit tests/analysis scripts.
+# Main RetroMend experiments use the root requirements.txt.
+
+numpy==1.23.2
+scipy==1.13.1
+pandas==2.3.2
+matplotlib==3.9.4
+PyYAML==6.0.3
+pytest==8.4.2
+psutil==7.0.0
+gym==0.26.2
+gymnasium==1.1.1
+torch==2.8.0
+torchvision==0.23.0
+ray==2.9.0
+eclipse-sumo==1.10.0
+libsumo==1.24.0.post0
+sumolib==1.24.0.post0
+sumotools==0.3.1

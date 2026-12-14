@@ -1,0 +1,17 @@
+<configuration>
+  <input>
+    <net-file value="/home/dk/ZYXProjects/tsc_thesis/scenarios/CoTV/Dublin/selected.net.xml"/>
+    <route-files value="/home/dk/ZYXProjects/tsc_thesis/scenarios/CoTV/Dublin/dublin_clip_rl.rou.xml"/>
+    <additional-files value="/home/dk/ZYXProjects/tsc_thesis/scenarios/CoTV/Dublin/rl_vtypes.add.xml"/>
+  </input>
+
+  <time>
+    <begin value="0"/>
+    <end value="1000"/>
+    <step-length value="1"/>
+  </time>
+
+  <report>
+    <no-step-log value="true"/>
+  </report>
+</configuration>

@@ -1,0 +1,27 @@
+# E0: CoTV baseline, 2x2 grid (extension after clean-SHA main table).
+id: T46
+name: cotv_2x2_replace_1x6
+hypothesis: "CoTV 2x2 grid replaces the failed 1x6 synthetic multi scene; train baseline, then delay/RetroMend."
+scenario: CoTV_grid_22
+ray_name: CoTV_2x2grid
+seeds: [42, 43, 44]
+num_steps: 150
+workers: 13
+env_vars:
+  USE_ITS: "0"
+model:
+  predictor: none
+  integration: none
+  two_branch: false
+rl:
+  algo: PPO
+  lr: 1.0e-4
+  gamma: 0.999
+  train_batch_size: 10800
+  sgd_minibatch_size: 4096
+  num_sgd_iter: 10
+eval:
+  episodes: 20
+  seeds: [1001, 1002, 1003, 1004, 1005]
+  deterministic: true
+notes: "T46: 2x2 synthetic multi-intersection; Flow per-PID temp paths fix the 13-worker cfg race. 150 iter x 3 seeds."

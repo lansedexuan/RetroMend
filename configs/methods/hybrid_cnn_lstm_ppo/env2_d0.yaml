@@ -1,0 +1,16 @@
+# T37 Hybrid CNN-LSTM + PPO, ENV-2 (train_four_345), D0 main comparison.
+# Adapted to TSC-DelayLight env/action/reward; not the original multi-intersection paper.
+scenario: train_four_345
+model: etrans
+total_timesteps: 1000000
+num_envs: 3
+seed: 1
+n_steps: 2048
+batch_size: 64
+vf_coef: 0.5
+delay: 0
+predictor: checkpoints/methods/hybrid_cnn_lstm_ppo/hybrid_cnn_lstm_env2.pt
+predictor_type: cnn_lstm
+out_dir: artifacts/methods/hybrid_cnn_lstm_ppo/hybrid_env2_d0_1m
+run_root: artifacts/methods/hybrid_cnn_lstm_ppo
+eval: 5 routes x seeds 1001-1003, refine=0, D0
